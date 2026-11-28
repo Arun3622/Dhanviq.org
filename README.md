@@ -4,7 +4,7 @@
 
 🌐 **Official Website:** [https://dhanviq.com](https://dhanviq.com)  
 📧 **Business & Project Inquiries:** [dhanviq@outlook.com](mailto:dhanviq@outlook.com)  
-🏛️ **MSME Udyam Registration:** `UDYAM-MH-33-0860684` (Micro Enterprise, Government of India)  
+🏛️ **MSME Udyam Registration:(Micro Enterprise, Government of India)  
 ™️ **Trademark Filing:** `DHANVIQ` (Class 42 • Application No. `8148276`)  
 📍 **Location:** Mira Bhayandar, Mumbai Metropolitan Region, Maharashtra, India (Serving PAN-India & Remote Global Clients)
 
